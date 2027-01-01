@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **This project is archived and outdated.** It describes Pi-hole 4, Raspbian Stretch and the old `cloudflared` DNS proxy. Please don't use it for a new setup.
+>
+> The successor is **[pihole-unbound-redis-failover](https://github.com/magicdude4eva/pihole-unbound-redis-failover)**: Pi-hole 6 with Unbound, a Redis-compatible cache, an optional failover, and a one-line installer.
+
 [paypal]: https://paypal.me/GerdNaschenweng
 
 <p align="center">
